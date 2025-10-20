@@ -1,0 +1,46 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #e0c097;
+    margin: 0;
+    padding: 20px;
+    text-align: center;
+}
+
+h1{
+    background-color: #836015;
+    color: white;
+    padding: 10px;
+    border-radius: 40px;
+    text-align: center;
+    margin: auto;
+    width: 50%;
+    font-family: 'Poppins', sans-serif;
+    text-align: center;
+}
+input[type="text"] {
+    display: block;
+    width: 50%;
+    padding: 10px;
+    margin: 20px;
+    margin-left: auto;
+    margin-right: auto;
+    border: 2px solid #b48646;
+    border-radius: 15px;
+    font-size: 16px;
+}
+button {
+    display: block;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    margin: 20px auto;
+    padding: 12px 24px;
+    border-radius: 25px;
+    background-color: #836015;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+p{
+    color: #493407;
+    font-size: 25px;
+}
